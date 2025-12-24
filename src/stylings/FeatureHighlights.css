@@ -1,0 +1,103 @@
+/* =========================
+   Feature Highlights Section
+   ========================= */
+
+.feature-section {
+  background-color: #ffffff;
+}
+
+/* =========================
+   Section Title
+   ========================= */
+
+.feature-title {
+  font-size: 2.75rem;
+  font-weight: 600;
+  margin-bottom: 3rem;
+}
+
+/* Brand colors */
+.highlight-red {
+  color: #e41f3a; /* CodeArena red */
+}
+
+.highlight-blue {
+  color: #363f8f; /* CodeArena blue */
+}
+
+/* =========================
+   Feature Cards
+   ========================= */
+
+.feature-card {
+  height: 100%;
+  padding: 2.5rem 2rem;
+  border-radius: 18px;
+  background-color: #ffffff;
+  text-align: center;
+
+  /* Default border (RED) */
+  border: 2px solid #e41f3a;
+
+  /* Smooth animation */
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+    transition-delay: 0s;
+}
+
+/* Lift effect */
+.feature-card:hover {
+  /* Hover border → BLUE */
+  border-color: #363f8f;
+  transition-delay: 0.1s;
+}
+
+/* =========================
+   Icon Box
+   ========================= */
+
+.icon-box {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 1.5rem;
+  border-radius: 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Default background (RED) */
+  background-color: #e41f3a;
+
+  transition: background-color 0.25s ease;
+  transition-delay: 0s;
+}
+
+/* Icon style */
+.icon-box i {
+  font-size: 1.6rem;
+  color: #ffffff;
+  transition: transform 0.25s ease;
+}
+
+/* Hover icon box → BLUE */
+.feature-card:hover .icon-box {
+  background-color: #363f8f;
+  transition-delay: 0.1s;
+}
+/* =========================
+   Card Text
+   ========================= */
+
+.feature-card h4 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.feature-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+}

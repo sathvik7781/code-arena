@@ -1,0 +1,91 @@
+/* Section wrapper */
+.subscribe-section {
+  padding: 4rem 0;
+  display: flex;
+  justify-content: center;
+}
+
+/* Main blue card */
+.subscribe-card {
+  background-color: #363f8f;
+  border-radius: 28px;
+  padding: 3.5rem 2rem;
+  text-align: center;
+
+  width: 100%;
+  max-width: 1200px;   /* 🔑 SAME AS FOOTER */
+  margin: 0 auto;      /* center */
+}
+
+
+/* Title */
+.subscribe-title {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+/* Subtitle */
+.subscribe-subtitle {
+  font-size: 1.1rem;
+  color: #eaeaff;
+  max-width: 520px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.6;
+}
+
+/* Form layout */
+.subscribe-form {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 0.6rem;
+  max-width: 640px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Input */
+.subscribe-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0.9rem 1.2rem;
+  font-size: 1rem;
+  border-radius: 14px;
+}
+
+/* Button */
+.subscribe-btn {
+  background-color: #e41f3a;
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 0.75rem 2.2rem;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.subscribe-btn:hover {
+  background-color: #c91a32;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .subscribe-title {
+    font-size: 2rem;
+  }
+
+  .subscribe-form {
+    flex-direction: column;
+  }
+
+  .subscribe-btn {
+    width: 100%;
+  }
+}

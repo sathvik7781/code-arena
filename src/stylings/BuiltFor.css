@@ -1,0 +1,84 @@
+/* Section */
+.builtfor-section {
+  padding: 4rem 0;
+}
+
+/* Title */
+.builtfor-title {
+  text-align: center;
+  font-size: 3.2rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+}
+
+.highlight-red {
+  color: #e41f3a;
+}
+
+.highlight-blue {
+  color: #363f8f;
+}
+
+/* Card base */
+.built-card {
+  height: 420px;
+  border-radius: 22px;
+  position: relative;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Background images */
+.professional-card {
+  background-image: url("https://images.unsplash.com/photo-1580894732444-8ecded7900cd?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+}
+
+.student-card {
+  background-image: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f");
+}
+
+/* Overlay */
+.built-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+/* Content */
+.card-content {
+  position: relative;
+  z-index: 1;
+  color: #fff;
+  padding-left: 3rem;
+   display: flex;
+   flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-title {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+/* Button */
+.started-btn {
+  background-color: #363f8f;
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 0.75rem 2.2rem;
+  border-radius: 15px;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.started-btn:hover {
+  background-color: #e41f3a;
+}

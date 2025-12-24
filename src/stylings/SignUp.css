@@ -1,0 +1,50 @@
+.signup-container {
+  background-color: #ffffff;
+}
+
+.para-text {
+    font-family: sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.custom-input {
+  height: 52px;
+  border-radius: 12px;
+  border: 1.5px solid #000;
+}
+
+.custom-input:focus {
+  box-shadow: none;
+  border-color: #3b3f8c;
+}
+
+.signup-btn {
+  background-color: #3b3f8c;
+  color: white;
+  height: 52px;
+  border-radius: 14px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.signup-btn:hover {
+  background-color: #dc143d;
+}
+
+.login-link {
+  color: red;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* Right side image styling */
+.image-wrapper {
+  background-color: #d63a3a;
+  padding: 40px;
+  border-radius: 50%;
+}
+
+.person-img {
+  max-width: 350px;
+}

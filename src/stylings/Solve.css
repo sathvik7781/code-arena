@@ -1,0 +1,75 @@
+/* PAGE */
+.cq-page {
+  background-color: #ffffff;
+  padding: 40px 20px 60px;
+}
+
+/* TITLE */
+.cq-title {
+  text-align: center;
+  font-size: 46px;
+  font-weight: 700;
+  margin-bottom: 36px;
+}
+
+.cq-red {
+  color: #e41f3a;
+}
+
+.cq-blue {
+  color: #363f8f;
+}
+
+/* SCROLLABLE QUESTION CARD */
+.cq-card {
+  max-width: 1100px;
+  margin: 0 auto 40px;
+  background-color: #f4f6fb;
+  border-radius: 22px;
+  padding: 36px;
+
+  /* 🔥 IMPORTANT PART */
+  max-height: 520px;
+  overflow-y: auto;
+}
+
+/* Scrollbar */
+.cq-card::-webkit-scrollbar {
+  width: 6px;
+}
+
+.cq-card::-webkit-scrollbar-thumb {
+  background-color: #c7cbea;
+  border-radius: 10px;
+}
+
+.cq-card::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* CONTENT */
+.cq-question-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.cq-heading {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 22px 0 8px;
+}
+
+.cq-text {
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: #000;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .cq-card {
+    max-height: none;
+    overflow: visible;
+  }
+}

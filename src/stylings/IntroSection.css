@@ -1,0 +1,59 @@
+/* Section spacing */
+.intro-section {
+  background-color: #ffffff;
+}
+
+/* Main heading */
+.intro-title {
+  font-family: "Inter", sans-serif;
+  font-size: 3.5rem; /* ~44px (hero heading) */
+  font-weight: 600;
+  line-height: 1.2;
+  color: #363f8f ;
+  margin-bottom: 1.25rem;
+}
+
+/* Brand highlights */
+.highlight-red {
+  color: #e41f3a; /* CodeArena red */
+}
+
+/* Description */
+.intro-description {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: black;
+  max-width: 520px;
+  margin-bottom: 2rem;
+}
+
+/* CTA Button */
+.intro-btn {
+  background-color: #363f8f; /* CodeArena blue */
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 0.75rem 1.2rem;
+  border-radius: 15px;
+  border: none;
+}
+
+.intro-btn:hover {
+  background-color: #c91a32; /* slightly darker red */
+  color: #fff;
+}
+
+.intro-btn span {
+  display: inline-block;
+  transition: transform 0.2s ease, letter-spacing 0.2s ease;
+}
+
+/* Hover animation */
+.intro-btn:hover span {
+  transform: translateY(-1px) scale(1.03);
+  letter-spacing: 0.3px;
+}
+/* Image */
+.intro-image {
+  max-width: 100%;
+}

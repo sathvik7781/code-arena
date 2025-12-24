@@ -1,0 +1,54 @@
+.nav-link {
+  display: inline-block;        /* border only under text */
+  color: #000;
+  font-size: 1.25rem;           /* BIGGER font */
+  font-weight: 500;
+  padding: 0;
+  margin: 0 1.5rem;             /* space between links */
+  line-height: 1.2;
+  border-bottom: 3px solid transparent;
+  transition: color 0.2s ease, border-bottom-color 0.2s ease;
+}
+.nav-link:focus,
+.nav-link:active {
+  border-bottom-color: #e41f3a;
+}
+.nav-btn {
+  background-color: #363f8f; /* CodeArena red */
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 0.75rem 2rem;
+  border-radius: 15px;
+  border: none;
+}
+
+.nav-btn:hover {
+  background-color: #c91a32; /* slightly darker red */
+  color: #fff;
+}
+.nav-btn-outline {
+  background-color: #fff;
+  color: #363f8f;
+  border: 1px solid #363f8f;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 0.75rem 2rem;
+  border-radius: 15px;
+}
+
+.nav-btn-outline:hover {
+  background-color: #c91a32;
+  color: #fff;
+}
+/* Reserve space for auth buttons so center never shifts */
+.nav-auth-wrapper {
+  min-width: 260px;   /* SAME width as buttons area */
+  display: flex;
+  justify-content: flex-end;
+}
+
+.nav-auth-placeholder {
+  width: 100%;
+  height: 1px;
+}
